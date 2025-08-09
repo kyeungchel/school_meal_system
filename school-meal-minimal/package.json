@@ -1,0 +1,30 @@
+{
+  "name": "school-meal-system",
+  "version": "1.0.0",
+  "description": "학교급식 정산시스템 - 급식 데이터 파싱 및 달력 관리",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "school",
+    "meal",
+    "calendar",
+    "parsing"
+  ],
+  "author": "Developer",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "iconv-lite": "^0.6.3",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^5.1.6",
+    "xlsx": "^0.18.5"
+  }
+}
